@@ -51,7 +51,7 @@
 | Source | How | Code idea |
 |---|---|---|
 | **CSV files** | Read a comma-separated file | `pd.read_csv("file.csv")` |
-| **JSON** | Read nested data | `pd.read_json("file.json")` |
+| **JSON** | Read nested data | `pd.read_json("file.json")` |  
 | **SQL databases** | Run a query and load the result | `pd.read_sql(query, connection)` |
 | **APIs** | Request data from a web service, then convert | `requests.get(url).json()` then `pd.DataFrame(...)` |
 | **Web scraping** | Download a page and pick out the data | `requests` + BeautifulSoup (or `pd.read_html` for simple tables) |
